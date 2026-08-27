@@ -1,3 +1,5 @@
+
+
 # larva/laravel-wechat-notification-channel
 
 [![Packagist](https://img.shields.io/packagist/l/larva/laravel-wechat-notification-channel.svg?maxAge=2592000)](https://packagist.org/packages/larva/laravel-wechat-notification-channel)
@@ -16,7 +18,7 @@ composer require "larva/laravel-wechat-notification-channel"
 
 ## 配置
 
-无需配置
+需先配置 `overtrue/laravel-wechat`，本通道无需额外配置。
 
 ## 使用
 
